@@ -1,0 +1,46 @@
+{
+  "common": {
+    "appName": "منصة المتاجر",
+    "search": "بحث",
+    "cart": "السلة",
+    "login": "تسجيل الدخول",
+    "register": "التسجيل",
+    "logout": "خروج",
+    "dashboard": "لوحة التحكم",
+    "admin": "الإدارة",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "loading": "جاري التحميل...",
+    "noResults": "لا توجد نتائج",
+    "price": "السعر",
+    "stock": "المخزون",
+    "total": "الإجمالي",
+    "checkout": "الدفع",
+    "addToCart": "أضف إلى السلة"
+  },
+  "home": {
+    "hero": "منصة متاجر متعددة المستأجرين",
+    "subtitle": "أطلق متجرك الإلكتروني في دقائق",
+    "cta": "ابدأ الآن"
+  },
+  "products": {
+    "title": "المنتجات",
+    "filters": "المرشحات",
+    "category": "التصنيف",
+    "priceRange": "نطاق السعر"
+  },
+  "order": {
+    "status": {
+      "PENDING": "قيد الانتظار",
+      "PAID": "مدفوع",
+      "PROCESSING": "قيد المعالجة",
+      "SHIPPED": "تم الشحن",
+      "DELIVERED": "تم التسليم",
+      "CANCELLED": "ملغى",
+      "REFUNDED": "مسترد"
+    }
+  }
+}
